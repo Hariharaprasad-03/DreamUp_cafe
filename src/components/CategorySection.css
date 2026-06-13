@@ -1,0 +1,109 @@
+/* ===== CATEGORY SECTION ===== */
+.category-section {
+  padding: 32px 16px;
+}
+
+.category-section--alt {
+  background: var(--color-tertiary);
+}
+
+.category-section__header {
+  margin-bottom: 20px;
+}
+
+.category-section__title {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.6rem;
+  color: var(--color-neutral);
+  position: relative;
+  display: inline-block;
+}
+
+.category-section__title::after {
+  content: '';
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  width: 40px;
+  height: 3px;
+  background: var(--color-primary);
+  border-radius: 2px;
+}
+
+.category-section__subtitle {
+  margin-top: 10px;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--color-neutral-light);
+}
+
+/* Product Grid */
+.category-section__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+/* Enquire button for party orders */
+.category-section__enquire {
+  display: block;
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px 24px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--color-primary);
+  background: transparent;
+  border: 2px solid var(--color-primary);
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  text-align: center;
+}
+
+.category-section__enquire:hover {
+  background: var(--color-primary);
+  color: var(--color-white);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(164, 44, 44, 0.3);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (min-width: 768px) {
+  .category-section {
+    padding: 48px 32px;
+  }
+
+  .category-section__grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+
+  .category-section__title {
+    font-size: 1.8rem;
+  }
+
+  .category-section__enquire {
+    width: auto;
+    display: inline-block;
+  }
+}
+
+@media (min-width: 1024px) {
+  .category-section {
+    padding: 60px 48px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .category-section__grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+
+  .category-section__title {
+    font-size: 2rem;
+  }
+}

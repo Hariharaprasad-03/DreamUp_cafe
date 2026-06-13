@@ -1,0 +1,84 @@
+/* ===== MENU PAGE ===== */
+.menu-page {
+  padding-top: 60px; /* Offset for sticky header */
+  padding-bottom: 70px; /* Offset for bottom nav */
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Menu Hero Banner */
+.menu-hero {
+  position: relative;
+  width: 100%;
+  height: 220px;
+  background: linear-gradient(135deg, #A42C2C 0%, #5C0000 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.menu-hero__bg-text {
+  position: absolute;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 6rem;
+  color: rgba(255, 255, 255, 0.04);
+  letter-spacing: 4px;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.menu-hero__content {
+  position: relative;
+  z-index: 1;
+}
+
+.menu-hero__title {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 2rem;
+  color: var(--color-white);
+  margin-bottom: 8px;
+}
+
+.menu-hero__underline {
+  width: 60px;
+  height: 3px;
+  background: var(--color-secondary);
+  border-radius: 2px;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .menu-page {
+    padding-bottom: 0;
+  }
+
+  .menu-hero {
+    height: 280px;
+  }
+
+  .menu-hero__title {
+    font-size: 2.5rem;
+  }
+
+  .menu-hero__bg-text {
+    font-size: 8rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .menu-hero {
+    height: 350px;
+  }
+
+  .menu-hero__title {
+    font-size: 3rem;
+  }
+
+  .menu-hero__bg-text {
+    font-size: 10rem;
+  }
+}
